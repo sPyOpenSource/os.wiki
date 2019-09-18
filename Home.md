@@ -2,7 +2,7 @@ Welcome to the os wiki!
 
 # Java OS
 
-This is a Java OS project.
+This is a Java OS project. It is a fork from [JX](https://en.wikipedia.org/wiki/JX_(operating_system)) project.
 
 ## Build
 
