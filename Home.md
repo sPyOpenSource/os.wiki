@@ -3,7 +3,8 @@ Welcome to the os wiki!
 # Java OS
 
 This is a Java OS project.
-Build
+
+## Build
 
 Run following command to get the source code:
 
