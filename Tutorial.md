@@ -26,7 +26,7 @@ flowchart TD
 
 ## Chapters
 
-1. [JX Microkernel Environment
+1. [JX Microkernel
 ](01_jx_microkernel_environment)
 2. [Initial Naming Service
 ](02_initial_naming_service)
