@@ -7,13 +7,13 @@ This project is a dedicated **Java Operating System** built on top of the `jcore
 
 ```mermaid
 flowchart TD
-    A0["JX Microkernel Environment / Zero Core Library
+    A0["JX Microkernel
 "]
     A1["Memory Manager
 "]
     A2["Buffer Cache (BufferHashtable / BufferHead)
 "]
-    A3["Minimal JDK Collections
+    A3["Minimal JDK
 "]
     A4["Initial Naming Service
 "]
