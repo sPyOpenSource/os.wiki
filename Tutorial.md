@@ -11,7 +11,7 @@ flowchart TD
 "]
     A1["Memory Manager
 "]
-    A2["Buffer Cache (BufferHashtable / BufferHead)
+    A2["Disk Buffered Cache
 "]
     A3["Minimal JDK
 "]
