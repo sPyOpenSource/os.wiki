@@ -27,15 +27,15 @@ flowchart TD
 ## Chapters
 
 1. [JX Microkernel Environment / Zero Core Library
-](01_jx_microkernel_environment___zero_core_library_.md)
+](01_jx_microkernel_environment)
 2. [Initial Naming Service
-](02_initial_naming_service_.md)
+](02_initial_naming_service)
 3. [Memory Manager
-](03_memory_manager_.md)
+](03_memory_manager)
 4. [Buffer Cache (BufferHashtable / BufferHead)
-](04_buffer_cache__bufferhashtable___bufferhead__.md)
+](04_buffer_cache)
 5. [Minimal JDK Collections
-](05_minimal_jdk_collections_.md)
+](05_minimal_jdk_collections)
 
 ---
 
