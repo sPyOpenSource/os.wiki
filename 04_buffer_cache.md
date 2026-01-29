@@ -134,7 +134,7 @@ The Buffer Cache, built upon the `BufferHead` and `BufferHashtable`, is a fundam
 We learned:
 1. Disk data is wrapped in `BufferHead` objects.
 2. `BufferHashtable` provides near-instant lookup based on block ID, managing hash collisions efficiently.
-3. Both structures rely on the [Memory Manager](03_memory_manager_.md) for memory allocation.
+3. Both structures rely on the [Memory Manager](03_memory_manager) for memory allocation.
 
 Now that we know how to manage memory and cache disk data, the next critical step is to look at how the Java OS provides more familiar data structures and utilities, like lists and hash maps, required by higher-level services. We need to build the foundation for our system libraries.
 
