@@ -1,4 +1,4 @@
-# Chapter 5: Minimal JDK Collections
+# Chapter 5: Minimal JDK
 
 In the previous chapters, we focused on the absolute lowest layers of the Java OS: the [JX Microkernel Environment / Zero Core Library](01_jx_microkernel_environment___zero_core_library), memory allocation via the [Memory Manager](03_memory_manager), and raw data caching using the [Buffer Cache (BufferHashtable / BufferHead)](04_buffer_cache).
 
