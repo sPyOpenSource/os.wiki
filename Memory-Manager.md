@@ -1,6 +1,6 @@
 # Chapter 3: Memory Manager
 
-In [Chapter 2: Initial Naming Service](02_initial_naming_service_.md), we learned how to find critical system services using simple names, rather than complex memory addresses. We established that the most important service we need right after startup is the `MemoryManager`.
+In [Chapter 2: Initial Naming Service](Initial-Naming-Service), we learned how to find critical system services using simple names, rather than complex memory addresses. We established that the most important service we need right after startup is the `MemoryManager`.
 
 Now that we know *how* to find it, let’s explore *why* it is so essential and what it does.
 
@@ -110,7 +110,7 @@ We learned:
 
 Now that we understand how to manage and allocate memory, we can look at a vital component that relies heavily on this service: the **Buffer Cache**. The Buffer Cache uses allocated memory blocks to temporarily store frequently used data from the disk, dramatically speeding up the OS.
 
-[Buffer Cache (BufferHashtable / BufferHead)](04_buffer_cache__bufferhashtable___bufferhead)
+[Buffer Cache (BufferHashtable / BufferHead)](Cache-for-Disks)
 
 ---
 
