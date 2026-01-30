@@ -1,4 +1,4 @@
-# Chapter 1: JX Microkernel Environment / Zero Core Library
+# Chapter 1: JX Microkernel Environment
 
 Welcome to the foundation of the Java OS project! This chapter introduces the absolute core of our system—the environment that allows Java programs to run directly on the hardware.
 
