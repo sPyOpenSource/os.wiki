@@ -1,6 +1,6 @@
 # Chapter 2: Initial Naming Service
 
-In [Chapter 1: JX Microkernel Environment / Zero Core Library](01_jx_microkernel_environment), we successfully built the foundational environment, allowing Java code to execute directly on the hardware.
+In [Chapter 1: JX Microkernel Environment](01_jx_microkernel_environment), we successfully built the foundational environment, allowing Java code to execute directly on the hardware.
 
 Now that the core system is running, we have many specialized components that need to work together—things like the system clock, the file storage manager, and the networking interface.
 
