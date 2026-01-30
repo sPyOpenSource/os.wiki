@@ -30,7 +30,7 @@ The JX Microkernel approach ensures that only the most critical functions live a
 
 Everything else—like file management, networking, and security—is run as separate, isolated programs *on top* of the microkernel. This makes the OS more robust because if a file system component crashes, it won't take down the entire kernel.
 
-### B. The Zero Core Library (`zero`)
+### B. The Zero Core Library
 
 If the JX Microkernel is the raw hardware interface, the `zero` core library is the minimal set of Java classes built directly on that interface.
 
