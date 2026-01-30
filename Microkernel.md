@@ -131,7 +131,7 @@ Now that we have the foundation built and the core environment initialized, the 
 
 We need a central address book, which brings us to the topic of resource lookup and management: the Initial Naming Service.
 
-[Initial Naming Service](02_initial_naming_service)
+[Initial Naming Service](Initial-Naming-Service)
 
 ---
 
