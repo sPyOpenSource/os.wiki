@@ -1,6 +1,6 @@
 # Chapter 2: Initial Naming Service
 
-In [Chapter 1: JX Microkernel Environment](01_jx_microkernel_environment), we successfully built the foundational environment, allowing Java code to execute directly on the hardware.
+In [Chapter 1: JX Microkernel Environment](Microkernel), we successfully built the foundational environment, allowing Java code to execute directly on the hardware.
 
 Now that the core system is running, we have many specialized components that need to work together—things like the system clock, the file storage manager, and the networking interface.
 
@@ -112,7 +112,7 @@ We learned that:
 
 Now that we know how to find critical infrastructure services, we must understand the *most* important service we lookup: the one that controls all system resources.
 
-The next chapter dives deep into the service responsible for handling and managing the computer's memory: the [Memory Manager](03_memory_manager).
+The next chapter dives deep into the service responsible for handling and managing the computer's memory: the [Memory Manager](Memory-Manager).
 
 ---
 
