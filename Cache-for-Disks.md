@@ -1,6 +1,6 @@
 # Chapter 4: Buffer Cache (BufferHashtable / BufferHead)
 
-In [Chapter 3: Memory Manager](03_memory_manager_.md), we learned how to request and manage dedicated blocks of system memory (RAM). This is a fast resource. However, most of the actual system data—like files, configurations, and user applications—lives on persistent storage, typically a disk, which is significantly slower than RAM.
+In [Chapter 3: Memory Manager](Memory-Manager), we learned how to request and manage dedicated blocks of system memory (RAM). This is a fast resource. However, most of the actual system data—like files, configurations, and user applications—lives on persistent storage, typically a disk, which is significantly slower than RAM.
 
 If the operating system had to read data directly from the slow disk every single time a piece of information was needed, the system would crawl to a halt.
 
@@ -138,7 +138,7 @@ We learned:
 
 Now that we know how to manage memory and cache disk data, the next critical step is to look at how the Java OS provides more familiar data structures and utilities, like lists and hash maps, required by higher-level services. We need to build the foundation for our system libraries.
 
-This leads us to the topic of: [Minimal JDK Collections](05_minimal_jdk_collections).
+This leads us to the topic of: [Minimal JDK Collections](Minimal-JDK).
 
 ---
 
