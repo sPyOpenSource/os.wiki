@@ -27,15 +27,15 @@ flowchart TD
 ## Chapters
 
 1. [JX Microkernel
-](01_jx_microkernel_environment)
+](Microkernel)
 2. [Initial Naming Service
-](02_initial_naming_service)
+](Initial-Naming-Service)
 3. [Memory Manager
-](03_memory_manager)
+](Memory-Manager)
 4. [Cache for Disks
-](04_buffer_cache)
+](Cache-for-Disks)
 5. [Minimal JDK
-](05_minimal_jdk_collections)
+](Minimal-JDK)
 
 ---
 
