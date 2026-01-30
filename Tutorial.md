@@ -32,7 +32,7 @@ flowchart TD
 ](02_initial_naming_service)
 3. [Memory Manager
 ](03_memory_manager)
-4. [Cache Disks
+4. [Cache for Disks
 ](04_buffer_cache)
 5. [Minimal JDK
 ](05_minimal_jdk_collections)
