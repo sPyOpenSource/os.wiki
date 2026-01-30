@@ -2,7 +2,7 @@
 
 Welcome to the foundation of the Java OS project! This chapter introduces the absolute core of our system—the environment that allows Java programs to run directly on the hardware.
 
-## 1.1 The Ultimate Foundation: Why We Need JX/Zero
+## 1.1 Why Do We Need JX Interface?
 
 Imagine you are building a massive skyscraper entirely out of LEGO bricks (which represent Java objects and applications). Before you can place a single colorful brick, you need a stable, heavy concrete slab to anchor the entire structure to the earth.
 
