@@ -7,7 +7,7 @@ This project is a dedicated **Java Operating System** built on top of the `jcore
 
 ```mermaid
 flowchart TD
-    A0["JX Microkernel
+    A0["JX Microkernel Interface
 "]
     A1["Memory Manager
 "]
