@@ -148,7 +148,7 @@ By abstracting this complex memory management into `AbstractList`, developers bu
 
 The Minimal JDK Collections layer is the bridge between the raw, low-level microkernel environment and the high-level Java programming needed to build a complete OS.
 
-| Component | Role in the OS | Key Feature |
+| Component | Role in the JDK | Key Feature |
 | :--- | :--- | :--- |
 | **AbstractCollection** | Defines basic, universal collection behavior (e.g., `isEmpty()`). | Code consistency and utility. |
 | **AbstractList** | Provides the essential dynamic list structure. | Automatic resizing and robust management of item arrays. |
