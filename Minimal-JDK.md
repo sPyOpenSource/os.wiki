@@ -146,7 +146,7 @@ By abstracting this complex memory management into `AbstractList`, developers bu
 
 ## 5.5 Summary
 
-The Minimal JDK Collections layer is the bridge between the raw, low-level microkernel environment and the high-level Java programming needed to build a complete OS.
+The Minimal JDK layer is the bridge between the raw, low-level microkernel environment and the high-level Java programming needed to build a complete OS.
 
 | Component | Role in the JDK | Key Feature |
 | :--- | :--- | :--- |
