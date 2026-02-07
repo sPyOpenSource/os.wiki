@@ -12,7 +12,7 @@ Run following command to get the source code:
 
 This is a [NetBeans](https://netbeans.org/) project. It requires [compiler](https://github.com/sPyOpenSource/compiler) and [jcore](https://github.com/sPyOpenSource/jcore).
 
-# Tutorial: os
+# Tutorial
 
 This project is a dedicated **Java Operating System** built on top of the `jcore` *microkernel architecture*. Its primary goal is providing the foundational environment (the `zero` core) and a *minimal Java Development Kit* (JDK) necessary for running Java applications natively. Core OS services, such as the **Memory Manager** for resource handling and the **Buffer Cache** for optimizing I/O operations, are essential components accessed through a central **Naming Service**.
 
