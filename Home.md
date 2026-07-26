@@ -2,7 +2,7 @@ Welcome to the os wiki!
 
 # Java OS
 
-This is a Java OS project. It is based on [JX](https://en.wikipedia.org/wiki/JX_(operating_system)) project.
+This is a Java OS project. It is based on [JX](https://en.wikipedia.org/wiki/JX_(operating_system)) project. It is a GenAI based self evolving operating system.
 
 ## Build
 
