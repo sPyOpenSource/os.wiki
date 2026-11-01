@@ -38,19 +38,6 @@ flowchart TD
     A3 -- "Provides Base Utility" --> A2
 ```
 
-## Chapters
-
-1. [JX Microkernel
-](Microkernel)
-2. [Initial Naming Service
-](Initial-Naming-Service)
-3. [Memory Manager
-](Memory-Manager)
-4. [Cache for Disks
-](Cache-for-Disks)
-5. [Minimal JDK
-](Minimal-JDK)
-
 # Contribute
 
 Join us on: [Discord](https://discord.gg/w4fkPgg9) or [Git Server](http://s55969da3.adsl.online.nl/git/index.html#item/39)
